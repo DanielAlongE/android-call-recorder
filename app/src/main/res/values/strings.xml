@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Call Recorder</string>
+    <string name="label_service_active">Recording service active</string>
+    <string name="label_record_location">Recording location</string>
+    <string name="label_browse">Browse…</string>
+    <string name="label_split_mode">File mode</string>
+    <string name="mode_single">Single mixed file (mic + caller)</string>
+    <string name="mode_split">Separate files (mic and caller)</string>
+    <string name="label_root_status">Root / permission status</string>
+    <string name="action_check_root">Check root &amp; grant permission</string>
+    <string name="notif_channel_name">Call Recording</string>
+    <string name="notif_recording_title">Recording call</string>
+    <string name="notif_idle_title">Call Recorder standing by</string>
+</resources>
